@@ -2,6 +2,31 @@
 
 A React and TypeScript demo that encrypts text messages or files, downloads encrypted packages and keys, and recovers content with integrity verification using the browser's Web Crypto API.
 
+## HTTPS learning demo
+
+The GitHub Pages demo URL is <https://suttonb-000.github.io/Secure-Packager-WebApp/>.
+Use disposable sample data only. This is a learning demonstration, not a
+production-grade security product; see [Scope and limitations](#scope-and-limitations).
+
+The workflow in `.github/workflows/pages.yml` runs `npm ci`, lint, tests, and a
+production build on pushes and pull requests targeting `main`. Only successful
+`main` builds can deploy, and only the generated `dist/` directory is published.
+The workflow uses Node.js 24 and pinned GitHub Actions revisions. GitHub Pages
+must have **Settings → Pages → Source → GitHub Actions** enabled.
+
+The Pages build sets Vite's base path to `/Secure-Packager-WebApp/`; local
+`npm run dev` and normal builds keep their default base path. To preview the
+Pages-specific build locally:
+
+```sh
+npm run build -- --base=/Secure-Packager-WebApp/
+npm run preview -- --base=/Secure-Packager-WebApp/
+```
+
+Open the printed local URL with `/Secure-Packager-WebApp/` as its path. HTTPS
+hosting provides the secure context required for Web Crypto; it does not remove
+the application or device security limitations described below.
+
 ## Documentation
 
 - [Design and architecture](docs/architecture.md): module boundaries, data flow, design rationale, tradeoffs, and known gaps.
