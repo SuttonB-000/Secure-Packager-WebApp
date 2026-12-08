@@ -29,6 +29,8 @@ the application or device security limitations described below.
 
 ## Documentation
 
+- [Demo verification and screenshots](docs/demo-verification.md): automated results, human-reported browser checks, and independently exercised HTTPS flows.
+
 - [Design and architecture](docs/architecture.md): module boundaries, data flow, design rationale, tradeoffs, and known gaps.
 - [Class project report](docs/project-report.md): project purpose, secure coding practices, verification results, and learning outcomes.
 
